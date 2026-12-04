@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/tidb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([6526cb4](https://github.com/CoCreateJS/tidb/commit/6526cb43a2d934101a8d798b978e46ce0828c5f7))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([5bf9ed6](https://github.com/CoCreateJS/tidb/commit/5bf9ed685bb2830158068d6f52cc886229282503))
+* update server dependencies and database behavior ([08e7534](https://github.com/CoCreateJS/tidb/commit/08e7534046ab6cdbea1f043512ea38ac3b3cf4b2))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/tidb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
