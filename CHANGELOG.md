@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/tidb/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([f950628](https://github.com/CoCreateJS/tidb/commit/f9506283feeb26830554e28f45dd44b66bd56731))
+
 ## [3.0.1](https://github.com/CoCreateJS/tidb/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
