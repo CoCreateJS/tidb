@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/tidb/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([9f0d6f7](https://github.com/CoCreateJS/tidb/commit/9f0d6f7408474d1921b0622058fe12f44e5bf48d))
+
 # [3.0.0](https://github.com/CoCreateJS/tidb/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
